@@ -86,6 +86,7 @@ defaults write NSGlobalDomain NSAutomaticQuoteSubstitutionEnabled -bool false
 defaults write NSGlobalDomain NSAutomaticPeriodSubstitutionEnabled -bool false
 ## disable autocorrect
 defaults write NSGlobalDomain NSAutomaticSpellingCorrectionEnabled -bool false
+## TODO: unbind "Move left|right a space" in System Settings > Keyboard > Keyboard Shortcuts > Mission Control
 
 ## Terminal
 # TODO: figure out a way to do the following configs via script:

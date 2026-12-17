@@ -86,11 +86,12 @@
   tmuxifier = jimeh
   xdg-ninja = b3nj5m1n
 
-; ; js tools, installed via bun
+; js tools, installed via bun
 [bun]
   confluence-cli
   eval = "@google/clasp clasp"
   eval = "@likec4/lsp likec4-lsp"
+  ; TODO: allow self-update for pi
   eval = "@earendil-works/pi-coding-agent pi"
   local = ~/src/personal/bakery/pi
   neovim = neovim-node-host

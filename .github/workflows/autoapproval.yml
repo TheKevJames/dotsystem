@@ -3,11 +3,15 @@ name: autoapproval
 # The only reason .github/actions-permissions.json lets Actions approve pull
 # requests. That is safe only because this job runs none of the PR's code: it
 # must never check it out or run it.
+#
+# Now that Github disables pull_request_target in the default Actions policy,
+# this may no longer be the case since we had to switch to pull_request --
+# TODO: determine if there's a better option here.
 
 on:
   # The job runs none of the pull request's code: it only approves Renovate's
   # own pull requests, and needs the base repository's token to do so.
-  pull_request_target:  # zizmor: ignore[dangerous-triggers]
+  pull_request:
     types: [opened, reopened, synchronize]
 
 permissions: {}
