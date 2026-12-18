@@ -208,7 +208,7 @@ repos:
           # E010: Allow inline if-elif-fi blocks
           - E005,E010,E011,E040
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1-1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
         args: [-x]
