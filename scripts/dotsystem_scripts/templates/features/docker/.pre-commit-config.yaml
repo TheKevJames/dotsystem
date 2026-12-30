@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.17.0
+    rev: v2.19.0
     hooks:
       - id: hadolint
         args:
