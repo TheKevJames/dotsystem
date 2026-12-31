@@ -24,7 +24,7 @@ repos:
         additional_dependencies:
           - pyjson5==2.1.0
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.33.1
+    rev: v1.34.0
     hooks:
       - id: zizmor
   - repo: https://github.com/Lucas-C/pre-commit-hooks
